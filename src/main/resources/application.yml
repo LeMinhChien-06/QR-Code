@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: qr-service
+  thymeleaf:
+    prefix: classpath:/templates/
+    suffix: .html
+    mode: HTML
+    cache: false
+
+# QR Code configuration
+app:
+  qrStoragePath: uploads/qr-codes
+  qrBaseUrl: http://localhost:8080/api/files/qr
+  qrImageSize: 300
+
+# VietQR
+vietqr:
+  bankId: MB
+  accountNo: 0979799688888
+  accountName: LE MINH CHIEN
+
+logging:
+  level:
+    org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping: TRACE

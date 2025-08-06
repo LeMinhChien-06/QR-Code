@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>QR Code Viewer</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    .qr-container {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .info {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+<h1>Thông tin người dùng</h1>
+
+<div class="info">
+  <p><strong>Tên:</strong> <span th:text="${data.name}"></span></p>
+  <p><strong>Email:</strong> <span th:text="${data.email}"></span></p>
+  <p><strong>Số điện thoại:</strong> <span th:text="${data.phone}"></span></p>
+</div>
+
+<div class="qr-container">
+  <h2>QR Code</h2>
+  <img th:src="${qrImage}" alt="QR Code" />
+</div>
+
+</body>
+</html>
